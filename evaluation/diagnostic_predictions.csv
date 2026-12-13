@@ -1,0 +1,13 @@
+id,category,source,reference,baseline,guarded
+P1,diagnostic,The results of the experiment is significant.,The results of the experiment are significant.,The results of the experiment are significant.,The results of the experiment are significant.
+P2,diagnostic,Each student have submitted the report.,Each student has submitted the report.,Each student has submitted the report.,Each student has submitted the report.
+P3,diagnostic,I have seen him yesterday.,I saw him yesterday.,I saw him yesterday.,I saw him yesterday.
+P4,diagnostic,I have seen him before.,I have seen him before.,I have seen him before.,I have seen him before.
+P5,diagnostic,She discussed about the research proposal.,She discussed the research proposal.,She discussed the research proposal.,She discussed the research proposal.
+P6,diagnostic,He bought an university book.,He bought a university book.,He bought a university book.,He bought a university book.
+P7,diagnostic,They bought three book for the seminar.,They bought three books for the seminar.,They bought three books for the seminar.,They bought three books for the seminar.
+P8,diagnostic,The students completed their assignments.,The students completed their assignments.,The students completed their assignments.,The students completed their assignments.
+P9,diagnostic,Neither of the explanations seem plausible.,Neither of the explanations seems plausible.,Neither of the explanations seem plausible.,Neither of the explanations seem plausible.
+P10,diagnostic,Suppose she were the only witness. What would we do?,Suppose she were the only witness. What would we do?,Suppose she was the only witness. What would we do?,Suppose she was the only witness. What would we do?
+P11,diagnostic,An MBA can help with that transition.,An MBA can help with that transition.,A MBA can help with that transition.,An MBA can help with that transition.
+P12,diagnostic,"If she were here, she could explain it.","If she were here, she could explain it.","If she was here, she could explain it.","If she were here, she could explain it."

@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172d28;
+  background: #f2f5f1;
+  line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #15392f; color: #fff; }
+.wrap { width: min(960px, calc(100% - 36px)); margin-inline: auto; }
+.brand { font-weight: 750; padding-block: 15px; }
+main { padding-block: clamp(24px, 5vw, 48px); }
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: clamp(1.95rem, 5vw, 3rem); line-height: 1.1; letter-spacing: -.045em; }
+.intro { margin: 10px 0 24px; color: #445e55; }
+.panel { background: white; border: 1px solid #d4dfd7; border-radius: 14px; padding: clamp(14px, 3vw, 23px); }
+label, h3 { font-weight: 700; }
+textarea {
+  display: block; resize: vertical; min-height: 120px; width: 100%; margin: 8px 0 13px;
+  font: inherit; border: 1px solid #aebfb6; border-radius: 8px; background: #fbfcfb;
+  padding: 12px; color: inherit;
+}
+:focus-visible { outline: 3px solid #267c65; outline-offset: 3px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+button { border-radius: 8px; padding: 9px 15px; font: inherit; font-weight: 650; cursor: pointer; }
+.primary { border: 1px solid #206452; background: #206452; color: white; }
+.secondary { border: 1px solid #becbc4; background: white; color: inherit; }
+button:disabled { opacity: .65; cursor: wait; }
+#count { margin-left: auto; color: #445e55; font-size: .88rem; }
+#status { margin-top: 10px; }
+#status[data-error="true"] { color: #a22531; }
+#results { margin-top: 24px; }
+#cards { display: grid; gap: 12px; margin-top: 9px; }
+.comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.comparison > div { background: #f1f5f2; padding: 10px 12px; border-radius: 7px; min-width: 0; }
+h3 { font-size: .82rem; color: #465d54; margin-bottom: 4px; }
+.sentence { overflow-wrap: anywhere; white-space: pre-wrap; }
+mark { border-radius: 3px; padding: 0 1px; }
+mark.original { color: #8e1a29; background: #fde1e1; text-decoration: underline wavy; }
+mark.corrected { color: #105d45; background: #d9f3e6; text-decoration: underline; }
+.notes { margin: 10px 0 0; padding-left: 20px; font-size: .93rem; overflow-wrap: anywhere; }
+.no-edits { margin-top: 8px; color: #445e55; }
+@media (max-width: 575px) { .comparison { grid-template-columns: 1fr; } }

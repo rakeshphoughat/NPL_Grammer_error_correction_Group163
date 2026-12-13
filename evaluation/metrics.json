@@ -1,0 +1,62 @@
+{
+  "bea_development": {
+    "baseline": {
+      "tp": 1,
+      "fp": 1,
+      "fn": 36,
+      "exact": 11,
+      "controls": 10,
+      "overcorrections": 0,
+      "sentences": 47,
+      "precision": 0.5,
+      "recall": 0.02702702702702703,
+      "f0.5": 0.11111111111111112,
+      "exact_match": 0.23404255319148937,
+      "overcorrection_rate": 0.0
+    },
+    "guarded": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 36,
+      "exact": 11,
+      "controls": 10,
+      "overcorrections": 0,
+      "sentences": 47,
+      "precision": 1.0,
+      "recall": 0.02702702702702703,
+      "f0.5": 0.12195121951219513,
+      "exact_match": 0.23404255319148937,
+      "overcorrection_rate": 0.0
+    }
+  },
+  "diagnostic": {
+    "baseline": {
+      "tp": 6,
+      "fp": 3,
+      "fn": 1,
+      "exact": 8,
+      "controls": 5,
+      "overcorrections": 3,
+      "sentences": 12,
+      "precision": 0.6666666666666666,
+      "recall": 0.8571428571428571,
+      "f0.5": 0.6976744186046512,
+      "exact_match": 0.6666666666666666,
+      "overcorrection_rate": 0.6
+    },
+    "guarded": {
+      "tp": 6,
+      "fp": 1,
+      "fn": 1,
+      "exact": 10,
+      "controls": 5,
+      "overcorrections": 1,
+      "sentences": 12,
+      "precision": 0.8571428571428571,
+      "recall": 0.8571428571428571,
+      "f0.5": 0.8571428571428571,
+      "exact_match": 0.8333333333333334,
+      "overcorrection_rate": 0.2
+    }
+  }
+}

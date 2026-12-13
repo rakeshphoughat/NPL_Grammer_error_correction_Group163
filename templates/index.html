@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grammar Review</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <script defer src="{{ url_for('static', filename='review.js') }}"></script>
+</head>
+<body>
+  <header><div class="wrap brand">Grammar Review</div></header>
+  <main class="wrap">
+    <h1>Check your English grammar</h1>
+    <p class="intro">Compare your text with suggested corrections and see why each edit was flagged.</p>
+    <form id="review" class="panel" action="{{ url_for('correct') }}" method="post">
+      <label for="source">Text to review</label>
+      <textarea id="source" rows="6" maxlength="{{ max_text }}" placeholder="Enter one or more English sentences." aria-describedby="count"></textarea>
+      <div class="actions">
+        <button class="primary" type="submit">Check Grammar</button>
+        <button class="secondary" id="clear" type="button">Clear</button>
+        <span id="count">0 / {{ max_text }}</span>
+      </div>
+      <p id="status" role="status" hidden></p>
+    </form>
+    <section id="results" aria-labelledby="results-title" hidden>
+      <h2 id="results-title">Review results</h2>
+      <div id="cards"></div>
+    </section>
+  </main>
+</body>
+</html>
